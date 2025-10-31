@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryan Wahurwagh - E&TC Engineer</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for a clean, professional look */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: #3b82f6; /* Blue-500 */
+            margin-top: 8px;
+            border-radius: 9999px;
+        }
+        .card {
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .profile-img {
+            border-radius: 50%;
+            object-fit: cover;
+            width: 256px; /* 64 * 4 */
+            height: 256px; /* 64 * 4 */
+            border: 4px solid #3b82f6; /* Blue-500 border */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Header & Navigation --><header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-gray-900">ARYAN WAHURWAGH</h1>
+            <!-- Desktop Navigation --><div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="text-blue-600 hover:text-blue-800 transition duration-150">Home</a>
+                <a href="#skills" class="text-gray-600 hover:text-blue-600 transition duration-150">Skills</a>
+                <a href="#projects" class="text-gray-600 hover:text-blue-600 transition duration-150">Projects</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition duration-150">Contact</a>
+            </div>
+            <!-- Mobile Menu Placeholder --><!-- You might want to add a mobile menu toggle here if needed --><button class="md:hidden text-gray-600 hover:text-blue-600 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Hero Section --><section id="home" class="py-16 md:py-24 flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-3/5">
+                <p class="text-lg text-blue-600 font-semibold mb-2">Hello, I'm</p>
+                <h2 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    ARYAN WAHURWAGH
+                </h2>
+                <h3 class="text-2xl font-medium text-gray-600 mb-6">
+                    Electronics and Telecommunication Engineering Student
+                </h3>
+                <p class="text-xl text-gray-700 leading-relaxed mb-8">
+                    Dedicated final-year student with hands-on project experience and strong leadership skills.
+                    Seeking opportunities to apply **technical expertise** and drive innovative solutions in a
+                    professional engineering setting.
+                </p>
+                <a href="#contact" class="px-6 py-3 bg-blue-600 text-white font-bold rounded-lg shadow-lg hover:bg-blue-700 transition duration-300 transform hover:scale-105">
+                    Get In Touch
+                </a>
+            </div>
+            <!-- Profile Image --><div class="md:w-2/5 mt-12 md:mt-0 flex justify-center">
+                <img src="your_profile_image.png" alt="Aryan Wahurwagh" class="profile-img">
+            </div>
+        </section>
+
+        <!-- Separator --><div class="my-12 border-t border-gray-200"></div>
+
+        <!-- 2. Skills Section --><section id="skills" class="py-16">
+            <h2 class="section-title text-3xl font-bold text-gray-900 mb-10">Technical Skills</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Core Skills --><div>
+                    <h3 class="text-xl font-semibold text-blue-600 mb-4 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11.3 2.2 4.6 1.8 1.9 6.2c-.3 1.2-1.4 2-2.7 2-.7 0-1.2-.2-1.7-.5-1.7-1-3.3-2.3-5-3.6C8 6.7 6.4 5.3 4.5 4.5c-.3-.2-.7-.3-1.1-.3-.9 0-1.7.5-2.1 1.4L4.7 10.8l4.4 1.7c.4.1.8.2 1.3.2 1.3 0 2.4-.8 2.7-2l1.9-6.2-4.6-1.8Z"/><path d="m18.9 14.1 1.2 4.7c.5 1.9-.3 4-2 5.2s-4.3.4-6.3-1.1l-6.8-5.1c-1.9-1.4-2.8-3.6-2.2-5.7l.8-3.1"/><path d="M15.4 15.3c-.9-.6-2.3-.9-3.7-.9-1.4 0-2.8.3-3.7.9"/><path d="M15.4 16.5c-.9.6-2.3.9-3.7.9-1.4 0-2.8-.3-3.7-.9"/></svg>
+                        Core E&TC Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full font-medium">Control Systems & Instrumentation</span>
+                        <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full font-medium">Digital Electronics & Communication Systems</span>
+                        <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full font-medium">Microcontrollers, Arduino & Embedded Systems</span>
+                        <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full font-medium">Circuit Design & Troubleshooting</span>
+                    </div>
+                </div>
+
+                <!-- Additional Skills --><div>
+                    <h3 class="text-xl font-semibold text-blue-600 mb-4 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12l6-6"/><path d="M18 18l-6-6"/><path d="M15 3l3 3-6.5 6.5-3-3-6.5 6.5"/><path d="M21 9l-3 3-6.5-6.5 3-3 6.5 6.5"/></svg>
+                        Software & Other Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-badge bg-gray-200 text-gray-700 px-4 py-2 rounded-full font-medium">Programming (Basic Python)</span>
+                        <span class="skill-badge bg-gray-200 text-gray-700 px-4 py-2 rounded-full font-medium">MS Office (Word, Excel, PowerPoint)</span>
+                        <span class="skill-badge bg-gray-200 text-gray-700 px-4 py-2 rounded-full font-medium">Basic UX</span>
+                        <span class="skill-badge bg-gray-200 text-gray-700 px-4 py-2 rounded-full font-medium">Canva</span>
+                        <span class="skill-badge bg-gray-200 text-gray-700 px-4 py-2 rounded-full font-medium">MSCIT</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separator --><div class="my-12 border-t border-gray-200"></div>
+
+        <!-- 3. Projects Section --><section id="projects" class="py-16">
+            <h2 class="section-title text-3xl font-bold text-gray-900 mb-10">Academic Projects</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project: Third Eye for Blind Person --><div class="card p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Third Eye for Blind Person</h3>
+                    <p class="text-sm font-semibold text-blue-600 mb-4">Embedded Systems & Safety</p>
+
+                    <ul class="list-disc list-inside text-gray-700 space-y-3 pl-4">
+                        <li>
+                            **Concept:** A critical safety and mobility solution using sensors to detect obstacles in the user's path.
+                        </li>
+                        <li>
+                            **Functionality:** Provides immediate feedback, such as sounds, to alert the user of hazards.
+                        </li>
+                        <li>
+                            **Impact:** Significantly improves mobility, safety, confidence, and independence for blind people.
+                        </li>
+                        <li>
+                            **Recognition:** The project was a **Finalist at 121, COEP Pune**, demonstrating its technical merit and innovation.
+                        </li>
+                    </ul>
+
+                    <div class="mt-6">
+                        <a href="#" onclick="alert('Link to project demo/code would go here!')" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                            View Project Details
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 ml-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- NEW PROJECT: Automated Plant Watering System --><div class="card p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Automated Plant Watering System</h3>
+                    <p class="text-sm font-semibold text-blue-600 mb-4">IoT & Environmental Control</p>
+
+                    <ul class="list-disc list-inside text-gray-700 space-y-3 pl-4">
+                        <li>
+                            **Objective:** Designed and implemented an intelligent system to automate plant watering.
+                        </li>
+                        <li>
+                            **Technology:** Utilizes **soil moisture sensors** and a **microcontroller** (e.g., Arduino) to detect soil dryness.
+                        </li>
+                        <li>
+                            **Operation:** When soil moisture drops below a set threshold, a **water pump** is activated to deliver water.
+                        </li>
+                        <li>
+                            **Benefits:** Ensures optimal plant health, conserves water, and reduces manual effort in gardening or agriculture.
+                        </li>
+                    </ul>
+
+                    <div class="mt-6">
+                        <a href="#" onclick="alert('Link to project demo/code for Automated Plant Watering System would go here!')" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                            View Project Details
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 ml-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separator --><div class="my-12 border-t border-gray-200"></div>
+
+        <!-- 4. Education & Soft Skills Section (Combined) --><section id="education" class="py-16">
+            <h2 class="section-title text-3xl font-bold text-gray-900 mb-10">Background</h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Education --><div class="lg:col-span-2 p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-4 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.892L14.7 6.402a2 2 0 0 0-3.4 0l-6.7 2.628a1 1 0 0 0-.02 1.892l6.7 2.628a2 2 0 0 0 3.4 0l6.7-2.628Z"/><path d="M21 15.82a1 1 0 0 0-.019-1.892L14.7 11.322a2 2 0 0 0-3.4 0L4.6 13.952a1 1 0 0 0-.02 1.892l6.7 2.628a2 2 0 0 0 3.4 0l6.7-2.628Z"/><path d="M21 20.72a1 1 0 0 0-.019-1.892L14.7 16.222a2 2 0 0 0-3.4 0L4.6 18.852a1 1 0 0 0-.02 1.892l6.7 2.628a2 2 0 0 0 3.4 0l6.7-2.628Z"/></svg>
+                        Education
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="border-l-4 border-blue-500 pl-4 py-1">
+                            <p class="font-bold text-lg">B.E. Electronics and Telecommunication Engineering</p>
+                            <p class="text-gray-600">P.R. College of Engineering Technology, Amaravti</p>
+                            <p class="text-sm text-gray-500">2022 - 2026 (Final Year)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills & Activities --><div class="lg:col-span-1 p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-4 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .9-1.8 1.8-2.3a4.5 4.5 0 0 0 2.4-5.5a2.7 2.7 0 0 0-1.8-1.7a2.9 2.9 0 0 0-3.8 1.1A4.5 4.5 0 0 0 10.7 4.2a2.9 2.9 0 0 0-3.8-1.1a2.7 2.7 0 0 0-1.8 1.7a4.5 4.5 0 0 0 2.4 5.5c.9.5 1.6 1.3 1.8 2.3"/></svg>
+                        Soft Skills & Activities
+                    </h3>
+                    <div class="space-y-2">
+                        <span class="block text-gray-700 font-medium">- Strong Communication & Teamwork</span>
+                        <span class="block text-gray-700 font-medium">- Problem-solving Ability</span>
+                        <span class="block text-gray-700 font-medium">- Adaptable & Quick Learner</span>
+                        <span class="block text-gray-700 font-medium">- Discipline and Time Management</span>
+                        <div class="pt-2 text-sm text-gray-500 space-y-1">
+                            <p>— **NSS Cadet:** Developed leadership and discipline.</p>
+                            <p>— Active in fitness, gym training, and social helping.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 5. Contact Footer --><footer id="contact" class="bg-gray-800 text-white py-12 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-blue-400 mb-8 text-center">Get In Touch</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-16">
+                
+                <!-- Phone --><div class="flex items-center space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-5.31-5.31 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 3.08 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+                    <p class="text-lg">+91-8010604865</p>
+                </div>
+
+                <!-- Email --><div class="flex items-center space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <p class="text-lg">aryanwahurwagh@gmail.com</p>
+                </div>
+
+                <!-- Social Links (Placeholders) --><div class="flex space-x-6 pt-2">
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3-1 6-4 6-8s-2.7-6-6-6-6 3-6 7c0 4 3 7 6 8a4.8 4.8 0 0 0-1 3.5v4"/><path d="M11 15.5V17a2.5 2.5 0 0 1-5 0v-5a2.5 2.5 0 0 1 5 0v1.5"/><path d="M9 18h2.5"/><path d="M4 11h2.5"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center text-gray-400 mt-10 border-t border-gray-700 pt-6">
+                &copy; 2024 Aryan Wahurwagh. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for smooth scrolling --><script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            const href = anchor.getAttribute('href');
+            if (href && href !== '#') { // Ensure href is not empty or just '#'
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    try {
+                        document.querySelector(href).scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    } catch (error) {
+                        console.error("Error scrolling to selector:", href, error);
+                        // Fallback: if smooth scroll fails, jump directly
+                        window.location.hash = href;
+                    }
+                });
+            }
+        });
+        
+        // Basic function to simulate an alert with a simple box (as we can't use alert())
+        window.alert = function(message) {
+            const alertBox = document.createElement('div');
+            alertBox.style.cssText = 'position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 1000; border: 1px solid #3b82f6; max-width: 90%; text-align: center;';
+            alertBox.innerHTML = '<p class="text-gray-800 font-medium mb-4">' + message + '</p><button class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700" onclick="this.parentNode.remove()">Close</button>';
+            document.body.appendChild(alertBox);
+        };
+    </script>
+</body>
+</html>
